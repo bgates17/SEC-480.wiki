@@ -29,3 +29,7 @@
 ## Test server
 * https://super5.cyber.local
 * Login with root (password)
+
+## Configure server
+* Delete extra storage
+* New datastore (datastore2-super5)
