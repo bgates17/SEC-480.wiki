@@ -77,3 +77,20 @@
 * set nat source rule 10 outbound-interface eth0
 * set nat source rule 10 source address 10.0.17.0/24
 * set nat source rule 10 translation address masquerade
+
+# Setting up Xubuntu-wan and finishing milestone:
+
+## Setting up Xubuntu
+* Create a new VM called "xubuntu-wan" and choose linux/ubuntu (x64)
+* Memory = 3072, Disk1/Disk2 = 16 GB, Network = VM Network (temporary), CD Drive = ISO File
+* Start the machine and do the default configuration
+* sudo apt-get install git
+* git clone https://github.com/gmcyber/480share
+* cd 480share
+* chmod +x ubuntu-sealer.sh
+* ./ubuntu-sealer.sh
+
+## Configuring xubuntu
+* Created a named sudo user (bgates17)
+* Go to network connections > wired connection 1 > IPv4 Settings
+* Change to manual, Ip = 10.0.17.100, Netmask = 24, Gateway/DNS = 10.0.17.2
