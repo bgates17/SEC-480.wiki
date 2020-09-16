@@ -1,1 +1,2 @@
-This is the course page!
+# Milestones:
+[Milestone 1](https://github.com/bgates17/SEC-480/wiki/Milestone-1)
