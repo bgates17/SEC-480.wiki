@@ -33,3 +33,19 @@
 ## Configure server
 * Delete extra storage
 * New datastore (datastore2-super5)
+
+# Setting up ISO directory, vSwitch, Portgroup:
+
+## Getting the ISO's we need
+* Go into the larger datastore in storage and click (datastore browser)
+* Click "Create Directory" and call it "isos"
+* Click upload a file and browse to (\\foster-synology.cyber.local\480-SHARE\isos)
+* Take both Vyos and xUbuntu
+
+## Getting Portgroups and vSwitches
+* Go to Networking
+### Adding LAN and WAN
+* Create a new virtual switch called "480-WAN"
+* Click x on the uplink and then add
+* Add a port group called "480-WAN" and tie it to the virtual WAN switch
+* Repeat for 480-LAN
