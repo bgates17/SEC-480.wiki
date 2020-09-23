@@ -41,3 +41,6 @@
 * Add-DnsServerResourceRecordPtr -Name "3" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.ben.local"
 * Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "ben.local" -IPv4Address "10.0.17.3"
 * [DHCP Resource](https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-deploy-wps)
+
+## Finalizing for Video
+* On xubuntu change dns to 10.0.17.4 and domain to ben.local
