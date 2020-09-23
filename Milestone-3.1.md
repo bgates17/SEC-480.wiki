@@ -30,4 +30,14 @@
 ## Using PowerShell
 * Add-WindowsFeature AD-Domain-Services
 * Install-ADDSForest -DomainName ben.local -InstallDNS (Restart may be required before this command)
-* [Resource Used](https://www.dell.com/support/article/en-us/how10253/installing-active-directory-domain-services-and-promoting-the-server-to-a-domain-controller?lang=en)
+* [AD Resource](https://www.dell.com/support/article/en-us/how10253/installing-active-directory-domain-services-and-promoting-the-server-to-a-domain-controller?lang=en)
+* Install-WindowsFeature DHCP -IncludeManagementTools
+* netsh dhcp add securitygroups (adds admin and users groups on dhcp server)
+* Restart-Service dhcpserver
+* Add-DhcpServerInDC -DnsName dc.ben.local -IPAddress 10.0.17.4 (Add's DHCP to authorized list in AD)
+* Add-DhcpServerv4Scope -name "dcScope" -StartRange 10.0.17.101 -EndRange 10.0.17.150 -SubnetMask 255.255.255.0 -State Active
+* Set-DhcpServerv4OptionValue -DnsDomain ben.local -DnsServer 10.0.17.4
+* Set-DhcpServerv4OptionValue -Router 10.0.17.2
+* Add-DnsServerResourceRecordPtr -Name "3" -ZoneName "17.0.10.in-addr.arpa" -PtrDomainName "vcenter.ben.local"
+* Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "ben.local" -IPv4Address "10.0.17.3"
+* [DHCP Resource](https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-deploy-wps)
