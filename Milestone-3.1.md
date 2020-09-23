@@ -26,3 +26,8 @@
 * Set network to WAN
 * Changed hostname to "dc"
 * IP = 10.0.17.4, Subnet = 255.255.255.0, Gateway/DNS = 10.0.17.2
+
+## Using PowerShell to do the rest
+* Add-WindowsFeature AD-Domain-Services
+* Install-ADDSForest -DomainName ben.local -InstallDNS (Restart may be required before this command)
+* [Resource Used](https://www.dell.com/support/article/en-us/how10253/installing-active-directory-domain-services-and-promoting-the-server-to-a-domain-controller?lang=en)
