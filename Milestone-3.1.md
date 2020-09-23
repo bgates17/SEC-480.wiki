@@ -44,3 +44,5 @@
 
 ## Finalizing for Video
 * On xubuntu change dns to 10.0.17.4 and domain to ben.local
+* On dc add vyos A and PTR records on 10.0.17.2
+* Also add xubuntu
