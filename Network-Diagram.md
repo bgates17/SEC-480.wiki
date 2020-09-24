@@ -1,2 +1,2 @@
 # Network Diagram:
-![](https://app.diagrams.net/#G1UDNJxPVCzaRMJDxaJbo3b7SC3iv3XIFg)
+![](https://drive.google.com/file/d/1UDNJxPVCzaRMJDxaJbo3b7SC3iv3XIFg/view?usp=sharing)
