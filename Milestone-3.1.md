@@ -42,6 +42,11 @@
 * Add-DnsServerResourceRecordA -Name "vcenter" -ZoneName "ben.local" -IPv4Address "10.0.17.3"
 * [DHCP Resource](https://docs.microsoft.com/en-us/windows-server/networking/technologies/dhcp/dhcp-deploy-wps)
 
+## Enable Remote Desktop
+* Set-ItemProperty -Path "HKLM:\System\CurrentControlSet\Control\Terminal Server" -name "fDenyTSConnections" -value 0
+* Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
+* Enable remote desktop through settings
+
 ## Finalizing for Video
 * On xubuntu change dns to 10.0.17.4 and domain to ben.local
 * On dc add vyos A and PTR records on 10.0.17.2
