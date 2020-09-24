@@ -5,4 +5,4 @@
 
 # Assignments:
 * [Network Assignments](https://github.com/bgates17/SEC-480/wiki/Network-Assignments)
-[Network Diagram](https://drive.google.com/file/d/1UDNJxPVCzaRMJDxaJbo3b7SC3iv3XIFg/view?usp=sharing)
+* [Network Diagram](https://drive.google.com/file/d/1UDNJxPVCzaRMJDxaJbo3b7SC3iv3XIFg/view?usp=sharing)
