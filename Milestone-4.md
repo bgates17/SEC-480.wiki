@@ -20,3 +20,24 @@
 * Set-PowerCLIConfiguration -ParticipateInCeip $false -Scope User
 * Connect-VIServer -Server vcenter.ben.local (User: administrator@vsphere.local)
 
+## PowerCLI Base VM's
+* Get-VM
+### Setting the variables
+* $basevm = Get-VM -Name "CentOS7"
+* $basevm
+* $snapshot = Get-Snapshot -VM $basevm -Name "Base"
+* $snapshot
+* $vmhost = Get-VMHost -Name super5.cyber.local
+* $vmhost
+* $dstore = Get-Datastore -Name datastore2-super5
+* $dstore
+* $folder = Get-Folder -Name "BASE-VMS"
+* $folder
+### Using the variables to create linked clones
+* $newvm = New-VM -Name "centOS7.base.linked" -VM $basevm -LinkedClone -ReferenceSnapshot $snapshot -VMHost $vmhost -Datastore $dstore -Location $folder
+### In vSphere on Base-VMS
+* Clone to Virtual Machine
+* Name = centos7.base, and put it in the same folder
+* Take a snapshot on the new base VM and call it "Base" and then delete the linked clone
+### Do the same thing for all other VMS
+* Change $basevm and $snapshot variable to correct VMs and then run the same command but with the New-VM -Name
