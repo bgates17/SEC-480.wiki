@@ -43,5 +43,33 @@
 * Change $basevm and $snapshot variable to correct VMs and then run the same command but with the New-VM -Name
 
 ## Setting up FOG
-* On CentOS7 IP = 10.0.17.5/24, Gateway = 10.0.17.2, DNS = 10.0.17.4, Domain = ben.local
+* On CentOS7 IP = 10.0.17.5/24, Gateway = 10.0.17.2, DNS = 10.0.17.4, Domain = ben.local, hostname = fog
 * On dc add PTR and A Record for fog.ben.local
+* useradd ben, passwd ben, usermod -aG wheel ben
+### Setting up new partition
+* fdisk /dev/sdb
+* n
+* p
+* "defaults for the rest"
+* w
+
+* fdisk -l
+* mkfs.ext4 /dev/sdb1
+### Edit /etc/fstab file
+* nano /etc/fstab
+* Type in "/dev/sdb1 (tab) /images (tab) ext4 (tab) defaults (tab) 0 0"
+
+* mkdir /images
+* mount -a
+* log into named user
+* mkdir foginstall
+* cd foginstall/
+### Download git
+* sudo yum install git
+
+### Update Firewall before installing Fog
+
+### Fog install
+* git clone https://github.com/fogproject/fogproject.git
+* cd /fogproject/bin/
+* sudo ./installfog.sh
