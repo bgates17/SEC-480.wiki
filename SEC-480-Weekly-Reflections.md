@@ -9,4 +9,4 @@
 * With milestone 3.2, I got stuck on installing vCenter because my ESXi host wasn't connecting for some reason. (Fix: set service dns forwarding system)
 
 ## Week 4 + 5
-* At the beginning of milestone 4, I had trouble logging into vcenter which pushed me back a little bit. Devin was able to help me get in and my issue was a silly typo (like usual).
+* At the beginning of milestone 4, I had trouble logging into vcenter which pushed me back a little bit. Devin was able to help me get in and my issue was a silly typo (like usual). While installing fog I didn't change the firewall before doing the install so I wasn't able to ssh or access the fog website in order to install/upadate the service. I had to go back to do this before the install which took some time.
