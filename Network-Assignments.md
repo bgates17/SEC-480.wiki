@@ -9,3 +9,4 @@
 | vcenter | 480-WAN | 10.0.17.3 | milestone 3.2 |
 | dc1 | 480-WAN | 10.0.17.4 | milestone 3.1 |
 | xubuntu-wan | 480-WAN | 10.0.17.100 | milestone 1 |
+| fog | 480-WAN | 10.0.17.5 | milestone 4 |
