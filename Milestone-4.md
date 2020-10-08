@@ -41,3 +41,7 @@
 * Take a snapshot on the new base VM and call it "Base" and then delete the linked clone
 ### Do the same thing for all other VMS
 * Change $basevm and $snapshot variable to correct VMs and then run the same command but with the New-VM -Name
+
+## Setting up FOG
+* On CentOS7 IP = 10.0.17.5/24, Gateway = 10.0.17.2, DNS = 10.0.17.4, Domain = ben.local
+* On dc add PTR and A Record for fog.ben.local
