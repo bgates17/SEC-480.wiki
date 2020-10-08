@@ -68,8 +68,14 @@
 * sudo yum install git
 
 ### Update Firewall before installing Fog
+* sudo firewall-cmd --zone=public --add-service=https --permanent
+* do the same for ssh, tftp, ftp, MySQL, mountd, nfs, proxy-dhcp, and rpc-bind
 
 ### Fog install
 * git clone https://github.com/fogproject/fogproject.git
 * cd /fogproject/bin/
 * sudo ./installfog.sh
+
+### Fog Setup
+* Browse to https://fog/fog/management
+* Click Install/Update now
