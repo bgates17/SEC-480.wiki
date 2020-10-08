@@ -79,3 +79,6 @@
 ### Fog Setup
 * Browse to https://fog/fog/management
 * Click Install/Update now
+* Press enter on the install
+* Log in with fog (password)
+* Change the default password
