@@ -1,4 +1,4 @@
-`{
+`
 $cloner = Read-Host "Would you like to create a [F]ull clone or a [L]inked clone?"
 
 Write-Host "Interactive Mode - Made by Benjamin Gates"
@@ -55,4 +55,4 @@ if ($cloner -eq "L"){
     $newvm
     Write-Host "Your linked VM clone has been created"
     exit
-}}`
+}`
