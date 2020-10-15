@@ -10,3 +10,6 @@
 
 ## Week 4 + 5
 * At the beginning of milestone 4, I had trouble logging into vcenter which pushed me back a little bit. Devin was able to help me get in and my issue was a silly typo (like usual). While installing fog I didn't change the firewall before doing the install so I wasn't able to ssh or access the fog website in order to install/upadate the service. I had to go back to do this before the install which took some time. Also, when creating my own FOG image of Centos7, I forgot to put it on the WAN network instead of the VMWare network so the Fog server wasn't picking up the image for a while. Overall, I thought this milestone was a fun one and I felt like I really got the hang of it by the end. It may have been very time consuming, but it was enjoyable.
+
+## Week 6
+* I had a decent amount of trouble creating the script because I'm not great at coding. It took a decent amount of time to make, however, I didn't come across many issues. One of the only issues was when I would secure the password by using asterisk instead of clear-text, it would say the password was wrong every time.
