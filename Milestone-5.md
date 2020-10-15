@@ -55,4 +55,6 @@
          $newvm
          Write-Host "Your linked VM clone has been created"
          exit
-}`
+     }
+
+`
