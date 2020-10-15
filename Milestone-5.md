@@ -1,4 +1,5 @@
-`$cloner = Read-Host "Would you like to create a [F]ull clone or a [L]inked clone?"
+`
+$cloner = Read-Host "Would you like to create a [F]ull clone or a [L]inked clone?"
 
 Write-Host "Interactive Mode - Made by Benjamin Gates"
 $hostname = Read-Host "Enter vCenter hostname or ip address"
