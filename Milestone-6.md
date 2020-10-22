@@ -20,3 +20,4 @@
 * The command I used to execute was "ansible-playbook -i ansible_provision_6.txt -u vyos --ask-pass vyos-config.yml
 * I then created another playbook for DHCP and a separate config file
 * I ran the DHCP script with "ansible-playbook -i ansible_production_6.txt -u vyos --ask-pass vyos-dhcp-config.yml
+* All my files can be found
