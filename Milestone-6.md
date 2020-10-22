@@ -16,3 +16,5 @@
 * Create a file called ansible_provision_6.txt with the vyos host in it
 * On fw-blue5 do a "set service ssh listen-address 0.0.0.0 to allow ssh from ansible
 * In powershell do "ansible vyos -m ping -i ./ansible_provision_6.txt -u vyos --ask-pass" to ping fw-blue5
+* I created "config.sh.j2" and "vyos-config.yml" in order to execute the playbook
+* The command I used to execute was "ansible-playbook -i ansible_provision_6.txt -u vyos --ask-pass vyos-config.yml
