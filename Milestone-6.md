@@ -6,5 +6,6 @@
 * Type "createSwitch -switchName "BLUE5-LAN" -esxi_host "super5.cyber.local"" to connect and use the function
 * I also created a cloner2.ps1 script that takes information from my cloner.json file
 * To run this you just do a ./cloner2.ps1 and follow the script
+[utility.ps1](https://github.com/bgates17/SEC-480/blob/master/utility.ps1)
 
 ## Milestone 6.2
