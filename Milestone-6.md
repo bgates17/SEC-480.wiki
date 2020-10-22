@@ -10,3 +10,6 @@
 * [cloner2.ps1](https://github.com/bgates17/SEC-480/blob/master/cloner2.ps1)
 
 ## Milestone 6.2
+* Create a function in the utility.ps1 script that can change a network adapter
+* Create another function that gets the IP of a VM and prints it in ansible format
+*
