@@ -13,3 +13,6 @@
 
 ## Week 6
 * I had a decent amount of trouble creating the script because I'm not great at coding. It took a decent amount of time to make, however, I didn't come across many issues. One of the only issues was when I would secure the password by using asterisk instead of clear-text, it would say the password was wrong every time.
+
+## Week 7 (Milestone 6)
+* Wow, what a week. I had many issues with my scripts due to small typos in them, however, I understood pretty much everything. I'm feeling good about this week and what I accomplished.
