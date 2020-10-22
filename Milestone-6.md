@@ -12,4 +12,7 @@
 ## Milestone 6.2
 * Create a function in the utility.ps1 script that can change a network adapter
 * Create another function that gets the IP of a VM and prints it in ansible format
-*
+* Install ansible and other packages with "sudo apt install ansible sshpass python3-paramiko"
+* Create a file called ansible_provision_6.txt with the vyos host in it
+* On fw-blue5 do a "set service ssh listen-address 0.0.0.0 to allow ssh from ansible
+* In powershell do "ansible vyos -m ping -i ./ansible_provision_6.txt -u vyos --ask-pass" to ping fw-blue5
