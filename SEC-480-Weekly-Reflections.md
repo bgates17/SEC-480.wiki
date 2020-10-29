@@ -16,3 +16,6 @@
 
 ## Week 7 (Milestone 6)
 * Wow, what a week. I had many issues with my scripts due to small typos in them, however, I understood pretty much everything. I'm feeling good about this week and what I accomplished.
+
+## Week 8
+* This week was very tough. I had a couple of major issues that took me a while to figure out. Starting with my 480-fw, I did not have a next-hop for the BLUE-LAN network so nothing was going through to the VM's on that network. Another issue I had was with my SSH keypair not working. Eventually I figured out that I never did the "ssh-add" command to get my public key and I was using another boxes public key.
