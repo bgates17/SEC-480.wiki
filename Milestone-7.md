@@ -1,4 +1,4 @@
-# Milestone 7.1
+# Milestone 7.1:
 ## Deploying Servers and Checking Them
 * Using cloner2, deploy 3 centos boxes on blue5-lan and put them into the BLUE5 folder
 * GET-VM -Name centos-* | Start-VM
@@ -20,3 +20,5 @@
 * set protocols static route 10.0.5.0/24 next-hop 10.0.17.6 (or 200 if set to 200)
 * This will send anything going to the LAN network to the firewall's WAN interface in BLUE5
 
+# Milestone 7.2:
+## Deploying Ubuntu
