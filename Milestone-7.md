@@ -21,4 +21,14 @@
 * This will send anything going to the LAN network to the firewall's WAN interface in BLUE5
 
 # Milestone 7.2:
-## Deploying Ubuntu
+## Deploying Ubuntu and Checking
+* Use cloner2.ps1 to deployer two linked clones of ubuntu
+* GET-VM ("ubuntu-*") | Start-VM
+* Use GetIP function from utility and put IP's into provision_7 text file under [ubuntu_server]
+* Do a test ping using "ansible ubuntu_server -m ping -i ansible_provision_7.txt -u deployer --ask-pass"
+## Pushing Public Key
+* Change public key .yml file to ubuntu_server instead of centos
+* Make sure the public key is right by doing an "eval $(ssh-agent)" and an "ssh-add"
+* ansible-playbook -i ./ansible_provision_7.txt -u deployer -K --ask-pass push-public-key.yml
+* ssh deployer@10.0.5.79 should be passwordless and same with sudo -i
+## Setting up networking
