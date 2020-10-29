@@ -6,11 +6,14 @@
 * On fw-blue5 type "show dhcp server statistics" and "show dhcp server leases"
 * Configure ansible_provisions_7.txt with centos servers
 * Run the playbook using "ansible centos_server -m ping -i ansible_provision_7.txt -u deployer --ask-pass
+### Creating an SSH configuration playbook and .yml file
 * Do an "eval $(ssh-agent)" and a "ssh-add" command to get your public key
 * Create a push-public-key.yml file with public key being pushed into authorized keys
 * ansible-playbook -i ./ansible_provision_7.txt -u deployer -K --ask-pass push-public-key.yml
 * ssh deployer@10.0.5.75 (should be passwordless)
-
+### Setting up networking
+* Create a centos-networking.yml file and a ifcfg-script.j2 file
+* Run them using "ansible-playbook -i ansible_provision_7_networking.txt centos-networking.yml"
 ### SSH not working(Fixed)
 * SSH from Xubuntu-WAN to anything on the BLUE-LAN was not working
 * To fix it go onto 480-fw5 and type the following
