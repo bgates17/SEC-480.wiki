@@ -1,4 +1,5 @@
 # Milestone 7.1:
+* All of my code and files can be found [here!](https://github.com/bgates17/SEC-480)
 ## Deploying Servers and Checking Them
 * Using cloner2, deploy 3 centos boxes on blue5-lan and put them into the BLUE5 folder
 * GET-VM -Name centos-* | Start-VM
