@@ -10,3 +10,9 @@
 | dc1 | 480-WAN | 10.0.17.4 | milestone 3.1 |
 | xubuntu-wan | 480-WAN | 10.0.17.100 | milestone 1 |
 | fog | 480-WAN | 10.0.17.5 | milestone 4 |
+| fw-blue5 | 480-WAN | 10.0.17.6 | |
+|  | BLUE5-LAN | 10.0.5.2 | |
+| fog | 480-WAN | 10.0.17.5 | milestone 4 |
+| fog | 480-WAN | 10.0.17.5 | milestone 4 |
+| fog | 480-WAN | 10.0.17.5 | milestone 4 |
+| fog | 480-WAN | 10.0.17.5 | milestone 4 |
