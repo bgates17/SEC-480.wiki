@@ -32,3 +32,7 @@
 * ansible-playbook -i ./ansible_provision_7.txt -u deployer -K --ask-pass push-public-key.yml
 * ssh deployer@10.0.5.79 should be passwordless and same with sudo -i
 ## Setting up networking
+* Changed the ansible_provision_7_networking.txt to include ubuntu servers
+* Created an ubuntu config script
+* Created an ubuntu .yml file
+* ansible-playbook -i ansible_provision_7_networking.txt ubuntu-networking.yml
