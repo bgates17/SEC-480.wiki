@@ -53,4 +53,7 @@
 * set nat source rule 20 outbound-interface eth0
 * set nat source rule 20 source address 10.0.5.0/24
 * set nat source rule 20 translation address masquerade
-###
+### Windows Domain
+* Create windows-domain.yml
+* Run it with "ansible-playbook -i ansible_production_8.txt --ask-pass windows-domain.yml"
+* Test it with "ssh deployer@blue5@10.0.5.5" and do a "whoami" and "hostname"
