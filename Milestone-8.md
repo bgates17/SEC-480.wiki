@@ -29,3 +29,11 @@
 * Run cloner2.ps1 and do a linked clone of 2019 core
 ### Getting Mac Address
 * Get-VM "dc-blue5" | Get-NetworkAdapter | Select-Object Parent, Name, MacAddress
+### Vyos Static Mapping
+* Create a yml file called vyos-static-mapping and ansible_provision_8.txt for this (can be found in code)
+* ansible-playbook -i ansible_provision_8.txt --ask-pass vyos-static-mapping.yml
+* IP = 10.0.5.5
+* MAC = 00:50:56:80:a3:7e
+* You can check to see if it worked by going onto vyos and typing "show service dhcp-server"
+### Start dc-blue5
+* Get-VM -Name dc-blue5 | Start-VM
