@@ -37,3 +37,20 @@
 * You can check to see if it worked by going onto vyos and typing "show service dhcp-server"
 ### Start dc-blue5
 * Get-VM -Name dc-blue5 | Start-VM
+* ssh deployer@10.0.5.5 and check ipconfig /all to make sure everything worked
+* ssh vyos@10.0.5.2 and type "tail -n 200 /var/log/messages | grep 10.0.5.5" to see the DORA packets
+### Ansible Production 8
+* Create ansible_production_8.txt file
+* Test with "ansible domain_controller -m win_ping -i ansible_production_8.txt --ask-pass"
+### Windows Networking
+* Create windows-networking.yml and dhcp-to-static.ps1.j2
+* Run with "ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml"
+* Test with an ssh into 10.0.5.5 and checking "ipconfig /all"
+* Ping google.com
+### (If ping to google doesn't work)
+* A tracert showed me that the ping was stopping at 480-fw
+* Traffic wasn't being allowed out from the 10.0.5.0/24 network
+* set nat source rule 20 outbound-interface eth0
+* set nat source rule 20 source address 10.0.5.0/24
+* set nat source rule 20 translation address masquerade
+###
