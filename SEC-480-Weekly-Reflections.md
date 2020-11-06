@@ -19,3 +19,6 @@
 
 ## Week 8
 * This week was very tough. I had a couple of major issues that took me a while to figure out. Starting with my 480-fw, I did not have a next-hop for the BLUE-LAN network so nothing was going through to the VM's on that network. Another issue I had was with my SSH keypair not working. Eventually I figured out that I never did the "ssh-add" command to get my public key and I was using another boxes public key. Lastly, trying to do the networking on ubuntu was pretty hard and it took a while to figure out how to do it correctly. It took me a few tries and a lot of frustration.
+
+## Week 9
+* This week started off rough. My first issue was that my ben-adm lost its password and I had many troubles trying to reset it. After that, I had an issue with my vyos static mapping yml file that turned out to just be a typo (this took me hours to figure out).
