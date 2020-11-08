@@ -80,3 +80,5 @@
 ### Windows Networking with Static IP
 * Modify provision_8 and add vanhalen with its IP and hostname to [domain_controller]
 * Run ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml
+### Joining the Domain and DNS
+* Create a script called "domain-joiner.yml"
