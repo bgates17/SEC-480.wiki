@@ -82,3 +82,10 @@
 * Run ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml
 ### Joining the Domain and DNS
 * Create a script called "domain-joiner.yml"
+* Run the script with "ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml
+* Check to see if it worked by "ssh deployer@blue5.local@10.0.5.5" and "GET-ADComputer"
+* Log into vanhalen "ssh deployer@blue5.local@10.0.5.6" and do a "whoami" and "hostname"
+
+# Milestone 8.4 Win10 LTSC, Workstations 1 and 2
+## Deploying VM's
+* 
