@@ -94,5 +94,6 @@
 * Turn off the box and create a snapshot called "Base"
 * Deploy 2 wks's using cloner2
 ## Configuring Workstations
-
+* Get-VM "wks-*" | Start-VM
+* 
 
