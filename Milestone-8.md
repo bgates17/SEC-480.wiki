@@ -88,4 +88,4 @@
 
 # Milestone 8.4 Win10 LTSC, Workstations 1 and 2
 ## Deploying VM's
-* 
+* Grab the .iso file from \\foster-synology.cyber.local\ and throw it in the isos folder
