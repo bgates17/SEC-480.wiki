@@ -80,4 +80,4 @@
 ### Windows Networking with Static IP
 * Modify windows-networking.yml to change the hosts to windows_workstation
 * Modify provision_8 and add vanhalen with its IP and hostname to [windows_workstation]
-* Run ansible-playbook -i ansible_provision_8.txt --ask-pass windows-networking.yml
+* Run ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml
