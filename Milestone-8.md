@@ -78,7 +78,5 @@
 * ssh deployer@10.0.5.6 to check the ipconfig /all
 * shh vyos@10.0.5.2 to check the show service dhcp-server
 ### Windows Networking with Static IP
-* Modify windows-networking.yml to change the hosts to windows_workstation
-* Modify provision_8 and add vanhalen with its IP and hostname to [windows_workstation]
+* Modify provision_8 and add vanhalen with its IP and hostname to [domain_controller]
 * Run ansible-playbook -i ansible_production_8.txt --ask-pass windows-networking.yml
-* I AM STUCK HERE THIS NOT WORKING
