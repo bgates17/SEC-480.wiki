@@ -89,3 +89,8 @@
 # Milestone 8.4 Win10 LTSC, Workstations 1 and 2
 ## Deploying VM's
 * Grab the .iso file from \\foster-synology.cyber.local\ and throw it in the isos folder
+* Create a new VM with the iso and call it workstation.base
+* Start the VM and begin configuring it with the base configuration
+* Turn off the box and create a snapshot called "Base"
+
+
