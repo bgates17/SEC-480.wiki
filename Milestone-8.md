@@ -57,3 +57,27 @@
 * Create windows-domain.yml
 * Run it with "ansible-playbook -i ansible_production_8.txt --ask-pass windows-domain.yml"
 * Test it with "ssh deployer@blue5@10.0.5.5" and do a "whoami" and "hostname"
+
+# Milestone 8.2 Creating OU's:
+## Creating Files
+* Create a file called "create-ou.ps1.j2". This will be for the commands that actually make the OU's on the system using powershell
+* Create a file called "create-ou.yml". This will be used as a template to send over the ps1 script made above
+## Run the playbook
+* ansible-playbook -i ansible_production_8.txt --ask-pass create-ou.yml
+## Check the results
+* Make sure everything worked correctly by using the command on the system "Get-ADObject -Filter { ObjectClass -eq 'organizationalunit' }"
+
+# Milestone 8.3 Deploying vanhalen:
+## Vanhalen Setup
+### Create the VM
+* Run cloner2.ps1 to deploy a linked server-2019-gui VM
+### Static Map to Vyos
+* Modify provision_8 to have correct "static_map_Name" of "vanhalen"
+* Run "ansible-playbook -i ansible_provision_8.txt --ask-pass vyos-static-mapping.yml"
+* Turn on the VM with "start-vm"
+* ssh deployer@10.0.5.6 to check the ipconfig /all
+* shh vyos@10.0.5.2 to check the show service dhcp-server
+### Windows Networking with Static IP
+* Modify windows-networking.yml to change the hosts to windows_workstation
+* Modify provision_8 and add vanhalen with its IP and hostname to [windows_workstation]
+* Run ansible-playbook -i ansible_provision_8.txt --ask-pass windows-networking.yml
