@@ -92,5 +92,7 @@
 * Create a new VM with the iso and call it workstation.base
 * Start the VM and begin configuring it with the base configuration
 * Turn off the box and create a snapshot called "Base"
+* Deploy 2 wks's using cloner2
+## Configuring Workstations
 
 
