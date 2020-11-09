@@ -117,3 +117,4 @@
 * Create a file called rdp.yml and configure it
 * Make sure hosts are all windows boxes except dc-blue5
 * ansible-playbook -i ansible_production_8.txt --ask-pass rdp.yml
+* Try to RDP into one of the boxes using administrator@blue5.local
