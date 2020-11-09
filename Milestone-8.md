@@ -103,3 +103,7 @@
 * Run "ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml
 * Test with "ssh deployer@blue5@10.0.5.81"
 * Also test by "ssh deployer@blue5@10.0.5.5" and typing "Get-ADComputer
+### Install tools onto workstations using chocolatey
+* Create a script called "windows-software.yml" and configure it
+* Run the script with "ansible-playbook -i ansible_production_8.txt --ask-pass windows-software.yml"
+* Check to make sure everything installed by "ssh deployer@blue5@10.0.5.81" and typing "choco list --localonly"
