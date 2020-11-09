@@ -95,5 +95,11 @@
 * Deploy 2 wks's using cloner2
 ## Configuring Workstations
 * Get-VM "wks-*" | Start-VM
-* 
-
+* GetIP "wks-1"
+* GetIP "wks-2"
+### Domain Join the Workstations
+* Add the workstations to the production_8 file
+* Change the domain-joiner.yml to manage windows_workstations and change the OU path to workstations not servers
+* Run "ansible-playbook -i ansible_production_8.txt --ask-pass domain-joiner.yml
+* Test with "ssh deployer@blue5@10.0.5.81"
+* Also test by "ssh deployer@blue5@10.0.5.5" and typing "Get-ADComputer
