@@ -6,6 +6,7 @@
 * [Milestone 5](https://github.com/bgates17/SEC-480/wiki/Milestone-5)
 * [Milestone 6](https://github.com/bgates17/SEC-480/wiki/Milestone-6)
 * [Milestone 7](https://github.com/bgates17/SEC-480/wiki/Milestone-7)
+* [Milestone 8](https://github.com/bgates17/SEC-480/wiki/Milestone-8)
 
 # Assignments:
 * [Network Assignments](https://github.com/bgates17/SEC-480/wiki/Network-Assignments)
