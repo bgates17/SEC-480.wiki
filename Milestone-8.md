@@ -107,3 +107,13 @@
 * Create a script called "windows-software.yml" and configure it
 * Run the script with "ansible-playbook -i ansible_production_8.txt --ask-pass windows-software.yml"
 * Check to make sure everything installed by "ssh deployer@blue5@10.0.5.81" and typing "choco list --localonly"
+
+# Milestone 8.5 Power and RDP:
+## Power Script
+* Create a file called power.yml and configure it
+* Run "ansible-playbook -i ansible_production_8.txt --ask-pass power.yml"
+* Test by going on wks and doing "powercfg -list"
+## RDP Script
+* Create a file called rdp.yml and configure it
+* Make sure hosts are all windows boxes except dc-blue5
+* ansible-playbook -i ansible_production_8.txt --ask-pass rdp.yml
