@@ -1,4 +1,5 @@
 # Milestone 8.1 Deploying a DC:
+* All of my files and code can be found [here!](https://github.com/bgates17/SEC-480)
 ## Prerequisites
 
 ### Windows Core 2019 Setup
