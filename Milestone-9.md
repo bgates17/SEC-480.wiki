@@ -19,4 +19,5 @@
 * Add ADDS server remote admin tools to vanhalen
 * In Users on ADDS, promote deployer to domain admin
 
-## 
+## Run the Playbook
+* ansible-playbook -i ansible_production_9.txt -u deployer@blue5.local --ask-pass provision-groups-accounts.yml
