@@ -28,3 +28,9 @@
 
 ## Week 11
 * This week wasn't too bad especially since milestone 10 was fairly straightforward. I ran into a few minor issues, but overall it went well.
+
+## Week 12
+* A nice week with my family for Thanksgiving break!
+
+## Week 13 (Milestone 11)
+* I had trouble at the beginning of the lab because I wasn't able to mount the Ubuntu iso to my server. This was an issue out of my control (I think), so Devin had to help me with it. The rest of the milestone was pretty straight forward and I really didn't run into any issues.
