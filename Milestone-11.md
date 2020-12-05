@@ -14,3 +14,24 @@
 * ssh-add ~/Desktop/aws-480-keys/aws-deployer
 * ssh-copy-id -i ~/Desktop/aws-480-keys/aws-deployer deployer@super5.cyber.local
 * ssh deployer@super5.cyber.local
+## Docker
+* Follow this guide to install docker: https://docs.docker.com/engine/install/ubuntu/
+* Change lsb_release line to "focal \"
+* Finish install and test with a hello world
+## Create Named User
+* sudo adduser ben-adm
+* sudo usermod -aG docker ben-adm
+* Repeat above for adm and sudo
+## Docker Compose
+* sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+* chmod +x /usr/local/bin/docker-compose
+* docker-compose -v
+## SSHFS
+### On xUbuntu
+* sudo apt install sshfs
+* mkdir super5-mount
+* sshfs ben-adm@super5:SEC-480/docker super5-mount
+* Make a file with VSC in the mount
+### On Super5
+* git clone (my repo)
+* mkdir docker (inside SEC-480)
