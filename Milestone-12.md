@@ -47,3 +47,8 @@
 * docker container run --detach --tty --interactive --name mysql1 --network 480-wordpress --env MYSQL_ROOT_PASSWORD=(password) --env MYSQL_DATABASE-wordpress --env MYSQ:_USER=wordpress --env MYSQL_PASSWORD=(password) MySQL:5.7
 * docker container run --detach --tty --name wp1 --network 480-wordpress --publish 80:80 --env WORDPRESS_DB_HOST=mysql1:3306 --env WORDPRESS_DB_NAME=wordpress --env WORDPRESS_DB_USER=wordpress --env WORDPRESS_EB_PASSWORD=(password) Wordpress
 * Browse to "super5" on chrome
+### Clean Up
+* docker container rm -f wp1
+* docker container rm -f mysql1
+* docker system prune -a
+### 
