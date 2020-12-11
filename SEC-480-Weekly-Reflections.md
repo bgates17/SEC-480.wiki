@@ -34,3 +34,6 @@
 
 ## Week 13 (Milestone 11)
 * I had trouble at the beginning of the lab because I wasn't able to mount the Ubuntu iso to my server. This was an issue out of my control (I think), so Devin had to help me with it. The rest of the milestone was pretty straight forward and I really didn't run into any issues.
+
+## Week 14 (Milestone 12)
+* I didn't really have many issues this week, however, on the last part of the milestone I tried to direct the nginx index.html file to usr/local but it was /usr/share instead. This only took a quick google to figure out.
