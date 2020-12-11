@@ -27,3 +27,23 @@
 * docker network disconnect bridge nginx1
 * docker network connect 480-bridge nginx1
 * repeat for 2 and 3
+
+## Networking and Exposed Ports
+### Remove Containers
+* docker container rm -f nginx1 nginx2 nginx3 nginx4
+* docker container ls
+### New Exposed Container on Port 80
+* docker container run -it -d --name nginx-exposed --publish 80:80 --network 480-bridge nginx:alpine
+* sudo netstat -tupan : grep :::80
+* Browse to "super5" on browser to see if nginx page shows up
+### Exposed Container Using Host Network
+* docker rm -f nginx-exposed
+* docker container run -it -d --name nginx-exposed --network host nginx:alpine
+* sudo netstat -tupan | grep :::80
+* docker rm -f nginx-exposed
+### Wordpress Time
+* docker network create --driver bridge 480-wordpress
+* docker network ls
+* docker container run --detach --tty --interactive --name mysql1 --network 480-wordpress --env MYSQL_ROOT_PASSWORD=(password) --env MYSQL_DATABASE-wordpress --env MYSQ:_USER=wordpress --env MYSQL_PASSWORD=(password) MySQL:5.7
+* docker container run --detach --tty --name wp1 --network 480-wordpress --publish 80:80 --env WORDPRESS_DB_HOST=mysql1:3306 --env WORDPRESS_DB_NAME=wordpress --env WORDPRESS_DB_USER=wordpress --env WORDPRESS_EB_PASSWORD=(password) Wordpress
+* Browse to "super5" on chrome
