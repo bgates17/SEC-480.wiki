@@ -51,4 +51,31 @@
 * docker container rm -f wp1
 * docker container rm -f mysql1
 * docker system prune -a
-### 
+## Docker Compose and Volumes
+### Create Script
+* Create a script called docker-compose.yml (found in code) using data from containers above
+### Run Script
+* On super5 type "docker-compose up -d"
+* Create a blog post on WordPress
+### Docker Volume
+* docker volume prune
+* docker volume ls
+* docker volume inspect docker_mysql-data
+* docker network inspect docker_default
+### Bring Down Docker and Back Up
+* docker-compose down
+* docker system prune -a
+* docker volume ls
+* docker-compose up -d
+### Bind-Mount
+* docker-compose down
+* docker system prune -a
+* cd ~/
+* mkdir bind-mount
+* cd bind-mount/
+* echo $(hostname) - $(whoami) > index.html
+* cd ..
+* docker container run --detach --name apache1 --publish 80:80 -v /home/ben-adm/bind-mount:/usr/local/apache2/htdocs/ httpd
+* Browse to super5 on google
+### Bind-Mount with Nginx
+* docker container run --detach --name nginx --publish 8080:80 -v /home/ben-adm/bind-mount:/usr/share/nginx/html nginx
